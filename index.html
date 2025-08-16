@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="icon" href="favicon.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Турнир FC25 2x2 Ultimate Team</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #0e1a2b;
+        color: #fff;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background-color: #1b2d50;
+        padding: 20px;
+        text-align: center;
+    }
+    nav {
+        background-color: #10233e;
+        padding: 10px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+    nav a {
+        color: #00ffcc;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        color: #ffcc00;
+    }
+    main {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+    section {
+        background-color: #122544;
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 16px;
+    }
+    h2 {
+        color: #ffcc00;
+        border-bottom: 2px solid #00ffcc;
+        padding-bottom: 6px;
+    }
+    p {
+        font-size: 18px;
+        color: #e0e0e0;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <img src="fc25_logo.png" alt="Логотип турнира" style="height:68px; display:block; margin:0 auto 10px;">
+        <h1>Турнир FC25 2x2 Ultimate Team</h1>
+        <p>Добро пожаловать на официальный сайт турнира!</p>
+    </header>
+    <nav>
+        <a href="#news">Новости</a>
+        <a href="#reglament">Регламент</a>
+        <a href="#schedule">Расписание</a>
+        <a href="#table">Таблица</a>
+        <a href="#prizes">Призы</a>
+        <a href="#register">Регистрация</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#stream">Стрим</a>
+    </nav>
+    <main>
+        <section id="stream">
+  <h2>Стрим</h2>
+  <p style="opacity:.8">Если плеер не показывает видео — проверь параметр <code>parent</code>.</p>
+  <iframe
+    src="https://player.twitch.tv/?channel=yourchannel&parent=yourname.github.io"
+    width="100%" height="420" allowfullscreen
+    style="border:none;border-radius:8px"></iframe>
+</section>
+        <section id="news">
+            <h2>Новости</h2>
+            <p>Здесь будут размещаться актуальные новости о турнире.</p>
+        </section>
+        <section id="reglament">
+  <h2>Регламент</h2>
+  <ul>
+    <li>Игра: EA Sports FC25, режим Ultimate Team, формат 2 на 2</li>
+    <li>Платформы: PS5 / Xbox Series / PC</li>
+    <li>Участники: 8 команд</li>
+    <li>Этап 1: Швейцарская система — 4 тура</li>
+    <li>Этап 2: Плей‑офф — топ‑4 (1‑е vs 4‑е, 2‑е vs 3‑е; финал между победителями)</li>
+    <li>Время матча: 6 минут на тайм</li>
+    <li>Система очков: победа — 3, поражение — 0</li>
+    <li>Тай‑брейки: личная встреча → разница мячей → забитые мячи</li>
+    <li>Перед стартом — онлайн‑жеребьёвка стран: Бразилия, Франция, Германия, Нидерланды, Испания, Португалия, Англия, Италия</li>
+    <li><b>Запрещено</b>: карточки женских игроков; карточки игроков не из назначенной страны</li>
+    <li>Каждой команде — 3 паузы за матч (замены/тактика)</li>
+    <li>Все матчи транслируются на Twitch с комментариями</li>
+    <li>Администрация вправе вносить изменения в правила при необходимости</li>
+  </ul>
+</section>
+
+        <section id="schedule">
+  <h2>Расписание (Пн–Чт, 21:30–23:00)</h2>
+  <table>
+    <tr><th>Дата</th><th>Время</th><th>Матч</th></tr>
+    <tr><td>Пн</td><td>21:30</td><td>A vs B</td></tr>
+    <tr><td>Пн</td><td>22:00</td><td>C vs D</td></tr>
+    <tr><td>Пн</td><td>22:30</td><td>E vs F</td></tr>
+    <tr><td>Вт</td><td>21:30</td><td>G vs H</td></tr>
+  </table>
+  <p>По 2–3 матча за вечер. При переносах используем ближайший свободный слот.</p>
+</section>
+
+        <section id="table">
+  <h2>Турнирная таблица</h2>
+  <table id="standings">
+    <tr>
+      <th>Команда</th><th>Игры</th><th>Победы</th><th>Поражения</th>
+      <th>Забито</th><th>Пропущено</th><th>Разница</th><th>Очки</th>
+    </tr>
+    <tr><td>Team A</td><td>1</td><td>1</td><td>0</td><td>3</td><td>1</td><td>+2</td><td>3</td></tr>
+    <tr><td>Team B</td><td>1</td><td>0</td><td>1</td><td>1</td><td>3</td><td>-2</td><td>0</td></tr>
+  </table>
+</section>
+
+        <section id="prizes">
+  <h2>Призы</h2>
+  <p><b>Взнос с команды:</b> 500 ₽. Призовых мест — 1 (победитель).</p>
+  <p>Призовой фонд = сумма всех взносов. При 8 командах — 4000 ₽.</p>
+</section>
+        <section id="register">
+            <h2>Регистрация</h2>
+            <p>Информация о том, как зарегистрировать команду для участия в турнире.</p>
+        </section>
+        <section id="contacts">
+  <h2>Контакты</h2>
+  <p>Telegram: <a href="https://t.me/your_telegram" target="_blank">@your_telegram</a> |
+     ВКонтакте: <a href="https://vk.com/yourgroup" target="_blank">vk.com/yourgroup</a></p>
+</section>
+    </main>
+</body>
+</html>
